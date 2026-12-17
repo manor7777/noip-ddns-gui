@@ -1,0 +1,6 @@
+[Unit]
+Description=No-IP dynamic DNS update
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/noip-ddns-gui --update

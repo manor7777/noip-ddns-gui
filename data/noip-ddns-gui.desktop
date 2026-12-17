@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=No-IP DDNS
+GenericName=Dynamic DNS Updater
+Comment=Keep your No-IP hostname pointed at your public IP
+Exec=noip-ddns-gui
+Icon=noip-ddns-gui
+Terminal=false
+Categories=Network;Utility;
+Keywords=ddns;dns;noip;no-ip;ip;dynamic;
+StartupWMClass=noip-ddns-gui

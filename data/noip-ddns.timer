@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodic No-IP dynamic DNS update
+
+[Timer]
+OnActiveSec=20s
+OnUnitActiveSec=5min
+AccuracySec=20s
+Unit=noip-ddns.service
+
+[Install]
+WantedBy=timers.target
