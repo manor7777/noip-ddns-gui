@@ -26,7 +26,21 @@ sudo apt install python3 python3-gi gir1.2-gtk-3.0 fakeroot dpkg-dev
 sudo apt install ./dist/noip-ddns-gui_1.0.0_all.deb
 ```
 
-Or download the `.deb` from [Releases](../../releases) and install it with `sudo apt install ./noip-ddns-gui_*.deb`.
+Or download the latest `.deb` from [Releases](https://github.com/manor7777/noip-ddns-gui/releases/latest), with no build needed:
+
+```bash
+gh release download -R manor7777/noip-ddns-gui -p '*.deb' && sudo apt install ./noip-ddns-gui_*_all.deb
+```
+
+### Making a release
+
+Bump `VERSION` in `src/noipddns/core.py`, commit, then tag and push:
+
+```bash
+git tag v1.0.1 && git push origin v1.0.1
+```
+
+GitHub Actions builds the `.deb` and attaches it to the release.
 
 Then open **No-IP DDNS** from your app menu.
 
